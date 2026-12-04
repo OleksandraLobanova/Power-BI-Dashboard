@@ -51,3 +51,14 @@ Grade distribution and percentile analysis
 Dashboard Design
 
 The dashboard uses a pink color palette and a consistent visual style to make the analysis clear and easy to navigate.
+
+## Dashboard Preview
+
+### Class Performance
+![Class Performance](Class%20Performance.png)
+
+### Academic Performance Overview
+![Academic Performance Overview](Academic%20Performance%20Overview.png)
+
+### Analytics & Time Intelligence
+![Analytics & Time Intelligence](Analytics%20%26%20Time%20Intelligence.png)
